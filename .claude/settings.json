@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "c:\\Users\\ASUS\\projects\\oop\\WaterDistributionSystem\\src\\com\\waterdist",
+      "c:\\Users\\ASUS\\.claude\\projects\\c--Users-ASUS-projects-oop-WaterDistributionSystem\\memory",
+      "c:\\Users\\ASUS\\projects\\oop\\WaterDistributionSystem"
+    ]
+  }
+}
