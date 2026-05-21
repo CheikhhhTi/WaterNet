@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(Get-ChildItem \"c:\\\\Users\\\\ASUS\\\\projects\\\\oop\\\\WaterDistributionSystem\" -Force)",
-      "PowerShell(java -version 2>&1)",
-      "PowerShell(javac -version 2>&1)"
-    ]
-  }
-}
